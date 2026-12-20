@@ -4,6 +4,19 @@ Running log of changes made to the public website, newest entry on top.
 
 ---
 
+## 2026-12-20 — Branch addresses match Google Maps
+
+**Requested by:** User — make the branch addresses on the site match the Google Maps listings; picked the complete version.
+
+- Biñan: "GF, Lordes 88 Commercial Building, National Highway, Biñan, Laguna 4024" (was "GF, Lordes Bldg., National Highway, Biñan, Laguna").
+- Calamba: "Unit 1, Ground Floor, Dynasty Building, National Highway, Brgy. Halang, Calamba, Laguna 4027", landmark "(opposite Puregold Halang)" kept (was "Dynasty Building, Brgy. Halang, Calamba, Laguna").
+- Pages: branches, head-spa-binan, head-spa-calamba, head-spa-santa-rosa, head-spa-alabang-muntinlupa, head-spa-las-pinas-paranaque, head-spa-cabuyao. JSON-LD `streetAddress` updated and `postalCode` added on the two branch pages.
+- Map embeds, Get Directions and `hasMap` now search the business name plus address so they land on the Maps listing.
+
+**Status:** Prepared, not deployed.
+
+---
+
 ## 2026-10-27 (9) — Book page popup is controlled from CrownOS
 
 **Requested by:** User — the Book page popup poster should be managed from CrownOS (Promotions > Pop up Poster).
