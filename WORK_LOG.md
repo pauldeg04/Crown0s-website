@@ -8,7 +8,7 @@ Running log of changes made to the public website, newest entry on top.
 
 - The hosting ignore rule `**/.*` does not cover files inside hidden folders, so `.git` and `.claude` were being uploaded and anyone could download them.
 - Added `**/.*/**` to `firebase.json` and redeployed hosting. Checked: those paths now return 404.
-- Pages were left as they were live. The 2026-12-20 branch address change is committed but still **not deployed**.
+- Pages were left as they were live. The 2026-12-20 branch address change is committed but still **not deployed**. (Deployed later on 2026-12-29 at the user's request; all 114 live files match the repository.)
 - Do not roll hosting back to a release before this date; it would publish the folders again.
 - No user-facing change, so the manual is unchanged.
 
