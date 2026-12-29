@@ -4,6 +4,14 @@ Running log of changes made to the public website, newest entry on top.
 
 ---
 
+## 2026-12-29 — Security: hidden folders were publicly downloadable
+
+- The hosting ignore rule `**/.*` does not cover files inside hidden folders, so `.git` and `.claude` were being uploaded and anyone could download them.
+- Added `**/.*/**` to `firebase.json` and redeployed hosting. Checked: those paths now return 404.
+- Pages were left as they were live. The 2026-12-20 branch address change is committed but still **not deployed**.
+- Do not roll hosting back to a release before this date; it would publish the folders again.
+- No user-facing change, so the manual is unchanged.
+
 ## 2026-12-20 — Branch addresses match Google Maps
 
 **Requested by:** User — make the branch addresses on the site match the Google Maps listings; picked the complete version.
